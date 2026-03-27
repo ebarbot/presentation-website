@@ -1,0 +1,140 @@
+{
+    "profile": "French engineer specialized in Python programming, web development and artificial intelligence",
+    "education": [
+        {
+            "when": "2019-2023",
+            "title": "Master of Science in Engineering in CentraleSupélec, with a specialization in Computer Science and Artificial Intelligence",
+            "content": [
+                "French Grande École with a highly selective national exam for entry",
+                "Relevant courses:",
+                "Programming in Python, Object-oriented programming, Cloud computing and distributed computing, High performance computing",
+                "Deep learning, Computer Vision, Natural Language Processing, Reinforcement Learning, Decision systems"
+            ]
+        },
+        {
+            "when": "2017-2019",
+            "title": "Preparatory years for the competitive examination to the French “Grandes Ecoles” for scientific studies (MPSI/MP*)",
+            "content": ["Intense two-year program equivalent to a BSc in math and physics"]
+        }
+    ],
+    "professional_experience": [
+        {
+            "when": "September 2024 - today",
+            "title": "AI engineer at Galadrim",
+            "content": [
+                "I have worked on projects for various client companies, in an agile context, and developed web and mobiles applications that included AI bricks.",
+                "In these different projects, I used different technologies, especially :",
+                "- NLP: RAG to develop specialised chatbots; ideas classification; conversion of texts written in natural language into structured data",
+                "- Computer vision: OpenCV for line detections and pattern matching; OCR models to extract interesting textual data in images",
+                "- Programming languages: Typescript, Python, Sql, Go",
+                "- Web development: RESTful APIs, React, NextJS, FastAPI, Gin web framework",
+                "- Mobile development: React native, Expo go",
+                "- Deployment and cloud providers: Git, CI/CD, Docker, AWS, Azure, GCP"
+            ]
+        },
+        {
+            "when": "May - November 2023",
+            "title": "6-month computer vision internship in the CVN (Centre for Visual Computing) laboratory in CentraleSupélec",
+            "content": [
+                "Programming of <b>few-shot learning</b> methods and optimization algorithms in <b>Pytorch</b> for the classification of histopathology images, for the diagnosis of liver cancer patients",
+                "Participation to the conference paper 'A transductive few-shot learning approach for classification of digital histopathological slides from liver cancer'"
+            ]
+        },
+        {
+            "when": "April - August 2022",
+            "title": "5-month internship in Hitachi Rail",
+            "content": ["Creation of a <b>formal verification</b> environment in Ada for an existing software component"]
+        },
+        {
+            "when": "September 2021 - March 2022",
+            "title": "6-month internship in CEA List",
+            "content": ["Integration of a NLP tool (LIMA) in the Papyrus platform using <b>Rust</b> and <b>Java</b> programming, and use of this tool to analyze requirements and generate UML models"]
+        },
+        {
+            "when": "Summer 2020",
+            "title": "5-week internship in EDF, in the 'Data analytics for Production' service",
+            "content": ["Creation of presentation sheets about the different software tools used in the service"]
+        }
+    ],
+    "school_projects": [
+        {
+            "when": "October 2022 - March 2023",
+            "title": "Group project with Genvia",
+            "content": ["Data analysis and machine learning for the predictive maintenance of a production line of electrolyzers for hydrogen production"]
+        },
+        {
+            "when": "March 2023",
+            "title": "Group project in Natural Language Processing",
+            "content": ["Out-of-distribution detection between different datasets"]
+        },
+        {
+            "when": "February 2023",
+            "title": "Group project on decision systems",
+            "content": ["Modeling of a multi-objective optimization problem for the work planning of a company under various constraints"]
+        },
+        {
+            "when": "November-December 2022",
+            "title": "Group project in science communication",
+            "content": ["Creation of a board game to help the general public understand the Melissa project (an ESA research project on circular life support systems)"]
+        },
+        {
+            "when": "October 2022",
+            "title": "Machine learning group project",
+            "content": ["Prediction of the prices of Airbnb rentals in Berlin "]
+        },
+        {
+            "when": "May 2021",
+            "title": "Group project in object-oriented programming",
+            "content": ["Modeling of a Velib network in java"]
+        },
+        {
+            "when": "January 2021",
+            "title": "Group project in machine learning",
+            "content": ["Emails classification"]
+        },
+        {
+            "when": "November 2020",
+            "title": "Group project in formal methods",
+            "content": ["Formal methods modeling of the interactions of planes in Upaal to prevent collisions"]
+        },
+        {
+            "when": "June 2020",
+            "title": "Group project machine learning for energy",
+            "content": ["Analyzing electric consumption using machine learning to identify the different devices"]
+        },
+        {
+            "when": "November 2019 - May 2020",
+            "title": "Group project to perpetuate the knowledge of a course in the curriculum",
+            "content": ["Production of fact sheets and creation of a website to make these resources accessible"]
+        }
+    ],
+    "languages": [
+        "French: native",
+        "English: fluent",
+        "Spanish: medium",
+        "Esperanto: beginner",
+        "Swedish: beginner"
+    ],
+    "technical_skills": [
+        "Python, Typescript, Go, SQL",
+        "OpenCV, Pytorch",
+        "React, NextJS, FastAPI, React Native",
+        "Git, CI/CD, Docker, AWS, Azure, GCP",
+        "Some basic knowledge in C++, Matlab, OCaml, Java, Rust, Ada, Django"
+    ],
+    "soft_skills": [
+        "Problem solving",
+        "Team work",
+        "Communication",
+        "Curiosity",
+        "Autonnomy"
+    ],
+    "hobbies": [
+        "Climbing",
+        "Theater",
+        "Hiking",
+        "Role-playing games",
+        "Board games",
+        "Series"
+    ]
+}

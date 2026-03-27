@@ -7,6 +7,7 @@ export default function Simulations() {
   const pages = [
     { url: "/simulations/monte_carlo", title: "Estimation of pi by Monte Carlo method"},
     { url: "/simulations/guess_the_word", title: "Embedding-based guessing game"},
+    { url: "/simulations/pendulum", title: "Pendulum"}
   ]
   return (
     <Layout title="Simulations">

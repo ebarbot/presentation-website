@@ -146,7 +146,7 @@ export default function MonteCarloSimulation() {
             If we call <Equation latexFormula="p_n" /> the proportion of points
             inside the circle when we have generated{" "}
             <Equation latexFormula="n" /> points, according to{" "}
-            <a href="https://en.wikipedia.org/wiki/Law_of_large_numbers">
+            <a href="https://en.wikipedia.org/wiki/Law_of_large_numbers" className="underline">
               the law of large numbers
             </a>{" "}
             the limit of <Equation latexFormula="4 p_n" /> is

@@ -219,7 +219,7 @@ export default function PendulumSimulation() {
             If we call <Equation latexFormula="\theta" /> the angle between the
             pendulum and the vertical axis, the differential equation which
             governs
-            <a href="https://en.wikipedia.org/wiki/Pendulum_(mechanics)">
+            <a href="https://en.wikipedia.org/wiki/Pendulum_(mechanics)" className="underline">
               {" "}the motion of a pendulum{" "}
             </a>
             is

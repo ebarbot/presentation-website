@@ -1,26 +1,18 @@
-import Link from "next/link";
-
 import { Layout } from "@/app/components/Layout";
+import { LinkTile } from "@/app/components/LinkTile";
 
 
 export default function Simulations() {
   const pages = [
-    { url: "/simulations/monte_carlo", title: "Estimation of pi by Monte Carlo method"},
-    { url: "/simulations/guess_the_word", title: "Embedding-based guessing game"},
-    { url: "/simulations/pendulum", title: "Pendulum"}
+    { url: "/simulations/monte_carlo", title: "Estimation of pi by Monte Carlo method", image: "pixabay/pi.png"},
+    { url: "/simulations/guess_the_word", title: "Embedding-based guessing game", image: "pixabay/guessing.png"},
+    { url: "/simulations/pendulum", title: "Pendulum", image: "pixabay/swing.png"},
   ]
   return (
     <Layout title="Simulations">
       <div className="flex flex-wrap">
         {pages.map((page) => (
-          <Link href={page.url} key={page.url} >
-            <div className="bg-light-yellow rounded-2xl h-80 w-100 p-6 flex items-center justify-center m-3">
-              <p className="text-3xl text-center">
-                {page.title}
-              </p>
-            </div>
-            
-          </Link>
+          <LinkTile title={page.title} url={page.url} image={page.image} key={page.url}/>
         ))}
       </div>
     </Layout>

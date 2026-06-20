@@ -1,9 +1,9 @@
 {
-    "profile": "French engineer specialized in Python programming, web development and artificial intelligence",
+    "profile": "French engineer specialized in Python programming, web development and machine learning | CentraleSupélec",
     "education": [
         {
-            "when": "2019-2023",
-            "title": "Master of Science in Engineering in CentraleSupélec, with a specialization in Computer Science and Artificial Intelligence",
+            "when": "2019 - 2023",
+            "title": "Master of Science in Engineering in CentraleSupélec (formerly Centrale Paris), with a specialization in Computer Science and Artificial Intelligence",
             "content": [
                 "French Grande École with a highly selective national exam for entry",
                 "Relevant courses:",
@@ -12,14 +12,14 @@
             ]
         },
         {
-            "when": "2017-2019",
+            "when": "2017 - 2019",
             "title": "Preparatory years for the competitive examination to the French “Grandes Ecoles” for scientific studies (MPSI/MP*)",
             "content": ["Intense two-year program equivalent to a BSc in math and physics"]
         }
     ],
     "professional_experience": [
         {
-            "when": "September 2024 - today",
+            "when": "2024 - 2026",
             "title": "AI engineer at Galadrim",
             "content": [
                 "I have worked on projects for various client companies, in an agile context, and developed web and mobiles applications that included AI bricks.",
@@ -33,7 +33,7 @@
             ]
         },
         {
-            "when": "May - November 2023",
+            "when": "2023",
             "title": "6-month computer vision internship in the CVN (Centre for Visual Computing) laboratory in CentraleSupélec",
             "content": [
                 "Programming of <b>few-shot learning</b> methods and optimization algorithms in <b>Pytorch</b> for the classification of histopathology images, for the diagnosis of liver cancer patients",
@@ -41,17 +41,17 @@
             ]
         },
         {
-            "when": "April - August 2022",
+            "when": "2022",
             "title": "5-month internship in Hitachi Rail",
             "content": ["Creation of a <b>formal verification</b> environment in Ada for an existing software component"]
         },
         {
-            "when": "September 2021 - March 2022",
+            "when": "2021 - 2022",
             "title": "6-month internship in CEA List",
             "content": ["Integration of a NLP tool (LIMA) in the Papyrus platform using <b>Rust</b> and <b>Java</b> programming, and use of this tool to analyze requirements and generate UML models"]
         },
         {
-            "when": "Summer 2020",
+            "when": "2020",
             "title": "5-week internship in EDF, in the 'Data analytics for Production' service",
             "content": ["Creation of presentation sheets about the different software tools used in the service"]
         }

@@ -6,7 +6,8 @@ import { LinkTile } from "@/app/components/LinkTile"
 export default function Home() {
     return (
         <Layout title="Home">
-          <p>Hello, my name is Eliott Barbot and this is my presentation website</p>
+          <p>Hello, my name is Eliott Barbot, and this is my presentation website.</p>
+          <p>I am a French engineer, who graduated from CentraleSupélec, specialising in programming and machine learning.</p>
           <p>Here you can find:</p>
           <ul>
             <li>My CV</li>

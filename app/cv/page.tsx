@@ -72,11 +72,11 @@ export default function Cv() {
             </div>
           </div>
 
-          <SideSection title="Languages" data={cv_data.languages} />
           <SideSection
             title="Technical skills"
             data={cv_data.technical_skills}
           />
+          <SideSection title="Languages" data={cv_data.languages} />
           <SideSection title="Soft skills" data={cv_data.soft_skills} />
           <SideSection title="Hobbies" data={cv_data.hobbies} />
         </div>

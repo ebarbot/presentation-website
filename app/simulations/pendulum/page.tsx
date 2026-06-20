@@ -93,12 +93,12 @@ export default function PendulumSimulation() {
               <div key={i}>
                 {ongoingSimulation ? (
                   <p className={textColors[i]}>
-                    <Equation latexFormula="\theta_0" /> ={" "}
+                    <Equation latexFormula={`\\theta_{0${colors[i][0]}}`} /> ={" "}
                     {((theta0[i] * 180) / Math.PI).toFixed(0)}°
                   </p>
                 ) : (
                   <div className={cn("flex gap-3 items-center", textColors[i])}>
-                    <Equation latexFormula="\theta_0" />
+                    <Equation latexFormula={`\\theta_{0${colors[i][0]}}`} />
                     <Slider
                       value={[theta0[i]]}
                       onValueChange={([theta]) => {
@@ -216,8 +216,12 @@ export default function PendulumSimulation() {
         <div className="p-3 flex flex-col gap-3">
           <h2 className="italic text-2xl">How does it work?</h2>
           <p>
+            In this model, we neglect the effect of air friction, so the pendulum's mass is only
+            submitted to two forces: its weight, and the tension of the cord.
+          </p>
+          <p>
             If we call <Equation latexFormula="\theta" /> the angle between the
-            pendulum and the vertical axis, the differential equation which
+            pendulum and the vertical axis, it can be shown that the differential equation which
             governs
             <a href="https://en.wikipedia.org/wiki/Pendulum_(mechanics)" className="underline">
               {" "}the motion of a pendulum{" "}
@@ -227,7 +231,7 @@ export default function PendulumSimulation() {
           <p>
             <Equation latexFormula="\frac{d^2 \theta}{dt^2} = - \frac{g}{l} \sin(\theta)" />
           </p>
-          <p>So at each step, we compute:</p>
+          <p>Hence, to make this simulation, at each step we compute:</p>
           <ul>
             <li>
               <Equation latexFormula="\theta''(t) = - \frac{g}{l} \sin (\theta(t))" />
@@ -254,6 +258,9 @@ export default function PendulumSimulation() {
             More generally, in this approximation the oscillation period is{" "}
             <Equation latexFormula="T = 2 \pi \sqrt{ \frac{l}{g}}" /> : it does
             not depend on <Equation latexFormula="\theta_0" />
+          </p>
+          <p>
+            You can see this here by launching the simulation with two different small angles : these two pendulums will swing in sync for a long time.
           </p>
         </div>
       </div>

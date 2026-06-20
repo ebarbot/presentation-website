@@ -1,20 +1,28 @@
+"use client"
+
 import parse from "html-react-parser";
-import { IoLogoGithub, IoLogoLinkedin, IoMailOutline } from "react-icons/io5";
+import { IoChevronDown, IoChevronUp, IoLogoGithub, IoLogoLinkedin, IoMailOutline } from "react-icons/io5";
 
 import { Layout } from "@/app/components/Layout";
 import cv_data from "./cv_data.json";
+import { useState } from "react";
 
 
 type CvSectionProps = {
   title: string;
   data: { when: string; title: string; content: string[] }[];
+  defaultOpenStatus?: boolean;
 };
 
-function CvSection({ title, data }: CvSectionProps) {
+function CvSection({ title, data, defaultOpenStatus }: CvSectionProps) {
+  const  [isOpen, setIsOpen] = useState(defaultOpenStatus ?? false)
   return (
     <div className="flex flex-col gap-3">
-      <h2 className="text-2xl font-bold underline">{title}</h2>
-      {data.map((item) => (
+      <div className="flex items-center justify-between" onClick={() => setIsOpen(!isOpen)}>
+        <h2 className="text-2xl font-bold underline">{title}</h2>
+        {isOpen ? <IoChevronUp size={24}/> : <IoChevronDown size={24}/>}
+      </div>
+      {isOpen && data.map((item) => (
         <div
           key={item.title}
           className="bg-light-yellow rounded-xl p-3 flex flex-col gap-2"
@@ -45,18 +53,18 @@ export default function Cv() {
   return (
     <Layout title="CV" menuSection="CV">
       <div className="flex gap-10">
-        <div className="flex flex-col gap-10">
+        <div className="flex flex-col gap-10 grow">
           <div className="flex flex-col gap-3 bg-light-yellow rounded-xl p-3">
             {cv_data.profile}
           </div>
-          <CvSection title="Education" data={cv_data.education} />
+          <CvSection title="Education" data={cv_data.education} defaultOpenStatus={true} />
           <CvSection
             title="Professional experiences"
             data={cv_data.professional_experience}
           />
           <CvSection title="School projects" data={cv_data.school_projects} />
         </div>
-        <div className="w-1/4 flex flex-col gap-5">
+        <div className="w-1/4 flex flex-col gap-5 shrink-0">
           <div className="flex flex-col gap-3 bg-light-yellow rounded-xl p-3">
             <p className="text-xl">Barbot Eliott</p>
             <div className="flex gap-5">

@@ -71,7 +71,7 @@ export default function GuessTheWord() {
                 Start new game
               </Button>
             </div>
-            {secretWord && (
+            {(
               <div className="flex flex-col gap-3 items-start">
                 <div className="flex gap-3 items-center">
                   <Input
@@ -81,12 +81,12 @@ export default function GuessTheWord() {
                     onChange={(e) =>
                       setCurrentInput(e.target.value.toLowerCase())
                     }
-                    disabled={revealed}
+                    disabled={ revealed || !secretWord }
                   />
                   <Button
                     variant="orange"
                     onClick={handleSubmit}
-                    disabled={revealed}
+                    disabled={ revealed || !secretWord }
                   >
                     Submit
                   </Button>
@@ -95,7 +95,7 @@ export default function GuessTheWord() {
                 {revealed ? (
                   <p>The secret word was {secretWord}</p>
                 ) : (
-                  <Button variant="orange" onClick={() => setRevealed(true)}>
+                  <Button variant="orange" onClick={() => setRevealed(true)} disabled={!secretWord}>
                     Reveal the answer ?
                   </Button>
                 )}

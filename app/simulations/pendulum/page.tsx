@@ -155,7 +155,7 @@ export default function PendulumSimulation() {
               <Scatter
                 data={[angleToPoint(state.theta)]}
                 isAnimationActive={false}
-                key={i}
+                key={`point-${i}`}
               >
                 <Cell fill={colors[i]} />
               </Scatter>
@@ -168,7 +168,7 @@ export default function PendulumSimulation() {
                 stroke={colors[i]}
                 activeDot={false}
                 isAnimationActive={false}
-                key={i}
+                key={`line-${i}`}
               />
             ))}
           </ComposedChart>
@@ -208,7 +208,7 @@ export default function PendulumSimulation() {
                 stroke={colors[i]}
                 activeDot={false}
                 isAnimationActive={false}
-                KEY={i}
+                key={`curve-${i}`}
               />
             ))}
           </ComposedChart>
@@ -222,11 +222,11 @@ export default function PendulumSimulation() {
           <p>
             If we call <Equation latexFormula="\theta" /> the angle between the
             pendulum and the vertical axis, it can be shown that the differential equation which
-            governs
+            governs {" "}
             <a href="https://en.wikipedia.org/wiki/Pendulum_(mechanics)" className="underline">
-              {" "}the motion of a pendulum{" "}
+              the motion of a pendulum
             </a>
-            is
+            {" "} is
           </p>
           <p>
             <Equation latexFormula="\frac{d^2 \theta}{dt^2} = - \frac{g}{l} \sin(\theta)" />
@@ -243,7 +243,7 @@ export default function PendulumSimulation() {
               <Equation latexFormula="\theta(t+dt) \approx \theta(t) + dt \times \theta'(t+dt)" />
             </li>
           </ul>
-          <h3 className="italic text-xl mt-3">Small angles case</h3>
+          <h3 className="italic text-xl mt-5">Small angles case</h3>
           <p>
             When <Equation latexFormula="\theta" /> is small, we can make the
             approximation{" "}

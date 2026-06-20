@@ -20,7 +20,7 @@ export function SideMenu({ currentSection }: SideMenuProps) {
                 <Link 
                     href={section.url} key={section.url} 
                     className={cn(
-                        "rounded-full py-2 px-4 no-underline",
+                        "rounded-full py-2 px-4 no-underline hover:bg-yellow/70",
                         section.title==currentSection ? "bg-yellow" : ""
                     )}
                 >

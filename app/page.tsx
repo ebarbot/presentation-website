@@ -8,12 +8,14 @@ export default function Home() {
         <Layout title="Home">
           <p>Hello, my name is Eliott Barbot, and this is my presentation website.</p>
           <p>I am a French engineer, who graduated from CentraleSupélec, specialising in programming and machine learning.</p>
-          <p>Here you can find:</p>
-          <ul>
-            <li>My CV</li>
-            <li>Some simulations, and explanations about the science behind them</li>
-            <li>Maybe other things in the future</li>
-          </ul>
+          <div className="my-4">
+            <p>Here you can find:</p>
+            <ul>
+              <li>My CV</li>
+              <li>Some simulations, and explanations about the science behind them</li>
+              <li>Maybe other things in the future</li>
+            </ul>
+          </div>
           <div className="flex flex-wrap">
             <LinkTile title="CV" url="/cv" image="pixabay/cv.png"/>
             <LinkTile title="Simulations" url="/simulations" image="pixabay/simulation.png"/>

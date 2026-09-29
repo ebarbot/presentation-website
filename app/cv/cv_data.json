@@ -36,7 +36,7 @@
             "when": "2023",
             "title": "6-month computer vision internship in the CVN (Centre for Visual Computing) laboratory in CentraleSupélec",
             "content": [
-                "Programming of <b>few-shot learning</b> methods and optimization algorithms in <b>Pytorch</b> for the classification of histopathology images, for the diagnosis of liver cancer patients",
+                "Programming of <b>few-shot learning</b> methods and optimization algorithms in <b>PyTorch</b> for the classification of histopathology images, for the diagnosis of liver cancer patients, in collaboration with the Bicêtre hospital.",
                 "Participation to the conference paper 'A transductive few-shot learning approach for classification of digital histopathological slides from liver cancer'"
             ]
         },
@@ -117,7 +117,7 @@
     ],
     "technical_skills": [
         "Python, Typescript, Go, SQL",
-        "OpenCV, Pytorch",
+        "OpenCV, PyTorch",
         "React, NextJS, FastAPI, React Native",
         "Git, CI/CD, Docker, AWS, Azure, GCP",
         "Some basic knowledge in C++, Matlab, OCaml, Java, Rust, Ada, Django"
@@ -127,7 +127,7 @@
         "Team work",
         "Communication",
         "Curiosity",
-        "Autonnomy"
+        "Autonomy"
     ],
     "hobbies": [
         "Climbing",

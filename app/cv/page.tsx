@@ -57,11 +57,12 @@ export default function Cv() {
           <div className="flex flex-col gap-3 bg-light-yellow rounded-xl p-3">
             {cv_data.profile}
           </div>
-          <CvSection title="Education" data={cv_data.education} defaultOpenStatus={true} />
           <CvSection
             title="Professional experiences"
             data={cv_data.professional_experience}
+            defaultOpenStatus={true}
           />
+          <CvSection title="Education" data={cv_data.education} defaultOpenStatus={true} />
           <CvSection title="School projects" data={cv_data.school_projects} />
         </div>
         <div className="w-1/4 flex flex-col gap-5 shrink-0">

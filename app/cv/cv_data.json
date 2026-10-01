@@ -60,52 +60,62 @@
         {
             "when": "October 2022 - March 2023",
             "title": "Group project with Genvia",
+            "category": ["machine_learning"],
             "content": ["Data analysis and machine learning for the predictive maintenance of a production line of electrolyzers for hydrogen production"]
         },
         {
             "when": "March 2023",
             "title": "Group project in Natural Language Processing",
+            "category": ["machine_learning"],
             "content": ["Out-of-distribution detection between different datasets"]
         },
         {
             "when": "February 2023",
             "title": "Group project on decision systems",
+            "category": ["machine_learning"],
             "content": ["Modeling of a multi-objective optimization problem for the work planning of a company under various constraints"]
         },
         {
             "when": "November-December 2022",
             "title": "Group project in science communication",
+            "category": ["pop_science"],
             "content": ["Creation of a board game to help the general public understand the Melissa project (an ESA research project on circular life support systems)"]
         },
         {
             "when": "October 2022",
             "title": "Machine learning group project",
+            "category": ["machine_learning"],
             "content": ["Prediction of the prices of Airbnb rentals in Berlin "]
         },
         {
             "when": "May 2021",
             "title": "Group project in object-oriented programming",
+            "category": ["programming"],
             "content": ["Modeling of a Velib network in java"]
         },
         {
             "when": "January 2021",
             "title": "Group project in machine learning",
-            "content": ["Emails classification"]
+            "category": ["machine_learning"],
+            "content": ["Emails classification using emails metadata"]
         },
         {
             "when": "November 2020",
             "title": "Group project in formal methods",
+            "category": ["programming"],
             "content": ["Formal methods modeling of the interactions of planes in Upaal to prevent collisions"]
         },
         {
             "when": "June 2020",
             "title": "Group project machine learning for energy",
+            "category": ["machine_learning"],
             "content": ["Analyzing electric consumption using machine learning to identify the different devices"]
         },
         {
             "when": "November 2019 - May 2020",
             "title": "Group project to perpetuate the knowledge of a course in the curriculum",
-            "content": ["Production of fact sheets and creation of a website to make these resources accessible"]
+            "category": ["programming", "pop_science"],
+            "content": ["Production of fact sheets and creation of a website to make these resources available to students"]
         }
     ],
     "languages": [

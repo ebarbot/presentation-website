@@ -1,39 +1,65 @@
 "use client"
 
 import parse from "html-react-parser";
+import { useState } from "react";
 import { IoChevronDown, IoChevronUp, IoLogoGithub, IoLogoLinkedin, IoMailOutline } from "react-icons/io5";
 
 import { Layout } from "@/app/components/Layout";
+import { Button } from "@/app/components/ui/Button";
 import cv_data from "./cv_data.json";
-import { useState } from "react";
 
 
 type CvSectionProps = {
   title: string;
-  data: { when: string; title: string; content: string[] }[];
+  data: { when: string; title: string; content: string[]; category?: string[] }[];
   defaultOpenStatus?: boolean;
+  categories?: {catCode: string, displayText: string}[];
 };
 
-function CvSection({ title, data, defaultOpenStatus }: CvSectionProps) {
+function CvSection({ title, data, defaultOpenStatus, categories }: CvSectionProps) {
   const  [isOpen, setIsOpen] = useState(defaultOpenStatus ?? false)
+  const [currentCategory, setCurrentCategory] = useState('all')
   return (
     <div className="flex flex-col gap-3">
       <div className="flex items-center justify-between" onClick={() => setIsOpen(!isOpen)}>
         <h2 className="text-2xl font-bold underline">{title}</h2>
         {isOpen ? <IoChevronUp size={24}/> : <IoChevronDown size={24}/>}
       </div>
-      {isOpen && data.map((item) => (
-        <div
-          key={item.title}
-          className="bg-light-yellow rounded-xl p-3 flex flex-col gap-2"
-        >
-          <b>{item.title}</b>
-          <p className="text-lg italic">{item.when}</p>
-          {item.content.map((line, idx) => (
-            <p key={idx}>{parse(line)}</p>
+      {isOpen && (
+        <div className="flex flex-col gap-3">
+          {(categories != undefined) && 
+            <div className="flex gap-2 flex-wrap">
+              {[{catCode: "all", displayText: "All"}, ...categories ].map(cat => 
+                <Button
+                  onClick={() => setCurrentCategory(cat.catCode)}
+                  variant={cat.catCode == currentCategory ? "orange" : "yellow"}
+                  key={cat.catCode}
+                  className={cat.catCode == currentCategory ? "underline" : ""}
+                >
+                  {cat.displayText}
+                </Button>
+              )}
+            </div>
+          }
+          {data.map((item) => (
+            (
+              categories== undefined || 
+              currentCategory == "all" || 
+              (item.category && item.category.includes(currentCategory))
+            ) &&
+            <div
+              key={item.title}
+              className="bg-light-yellow rounded-xl p-3 flex flex-col gap-2"
+            >
+              <b>{item.title}</b>
+              <p className="text-lg italic">{item.when}</p>
+              {item.content.map((line, idx) => (
+                <p key={idx}>{parse(line)}</p>
+              ))}
+            </div>
           ))}
         </div>
-      ))}
+      )}
     </div>
   );
 }
@@ -53,7 +79,7 @@ export default function Cv() {
   return (
     <Layout title="CV" menuSection="CV">
       <div className="flex gap-10">
-        <div className="flex flex-col gap-10 grow">
+        <div className="flex flex-col gap-10">
           <div className="flex flex-col gap-3 bg-light-yellow rounded-xl p-3">
             {cv_data.profile}
           </div>
@@ -63,7 +89,15 @@ export default function Cv() {
             defaultOpenStatus={true}
           />
           <CvSection title="Education" data={cv_data.education} defaultOpenStatus={true} />
-          <CvSection title="School projects" data={cv_data.school_projects} />
+          <CvSection
+            title="School projects"
+            data={cv_data.school_projects}
+            categories={[
+              {catCode: "machine_learning", displayText: "Data science & machine learning"},
+              {catCode: "programming", displayText: "Software development & web development"},
+              {catCode: "pop_science", displayText: "Science popularization & pedagogy"}
+            ]}
+          />
         </div>
         <div className="w-1/4 flex flex-col gap-5 shrink-0">
           <div className="flex flex-col gap-3 bg-light-yellow rounded-xl p-3">

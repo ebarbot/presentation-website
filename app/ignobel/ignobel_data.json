@@ -1,0 +1,275 @@
+{
+    "posts": [
+        {
+            "title": "Introduction",
+            "imageLink": "/images/ignobel/ignobel_logo.png",
+            "paragraphs": [
+                [
+                    "In this world, there are people who study serious subjects and come with bullshit answers, and there are also people who study bullshit questions and come with serious answers. The research works that receive an Ig Nobel prize fall in the latter category."
+                ],
+                [
+                    "This prize has been created in 1991, and it aims to \"honor achievements so surprising that they make people LAUGH, then THINK. The prizes are intended to celebrate the unusual, honor the imaginative — and spur people's interest in science, medicine, and technology\" (according to ",
+                    { 
+                        "href": "https://improbable.com/ig/about-the-ig-nobel-prizes/", 
+                        "text": "their website"
+                    },
+                    ")."
+                ],
+                [
+                    "It is organized by the magazine Annals of Improbable Research, and unlike the Nobel prize, the Ig Nobel awards categories vary each year."
+                ],
+                [
+                    "You can find the list of Ig Nobel winners ",
+                    {
+                        "href": "https://improbable.com/ig/winners/",
+                        "text": "here"
+                    },
+                    "."
+                ]
+            ]
+        },
+        {
+            "title": "Cats",
+            "imageLink": "https://figures.semanticscholar.org/45d3b97b6a840b0ecc3e3b29591abe25f9636693/1-Figure1-1.png",
+            "paragraphs": [
+                [
+                    "Let's start by talking about the 2017 Ig Nobel Prize in physics."
+                ],
+                [
+                    "It rewards the (quite wide-known, I think) article ",
+                    { 
+                        "href": "https://www.drgoulu.com/wp-content/uploads/2017/09/Rheology-of-cats.pdf",
+                        "text": "\"On the Rheology of cats\""
+                    },
+                    "."
+                ],
+                [
+                    "This 3-page article, written by Marc-Antoine Fardin from Lyon, and published in the serious journal Rheology Bulletin, tries to answer a crucial question: are cats both liquid and solid?"
+                ],
+                [
+                    "To do so, he uses rheology, which is the branch of fluid mechanics that studies the deformation and flow of matter."
+                ],
+                [
+                    "By estimating several rheological parameters, we learn that cats are special rheological objects, whose rheological behaviour vary a lot depending on the situation, and therefore \"a rich model system for rheological research\", even though \"much more work remains ahead\" on this question."
+                ],
+                [
+                    "To conclude, go read the article, it is short and there are lots of cute cats pictures."
+                ]
+            ]
+        },
+        {
+            "title": "Chickens",
+            "imageLink": "/images/ignobel/chicken.png",
+            "paragraphs": [
+                [
+                    "In this post, let's talk about the 2015 Ig Nobel Prize in biology, which rewards the article ",
+                    {
+                        "href": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0088458&type=printable",
+                        "text": "\"Walking Like Dinosaurs: Chickens with Artificial Tails Provide Clues about Non-Avian Theropod Locomotion\""
+                    },
+                    "."
+                ],
+                [
+                    "As its name suggests, in this article written by 5 researchers from Santiago and Chicago, they try to use chickens to recreate how dinosaures walked."
+                ],
+                [
+                    "Their approach is to say that, yes, birds evolved from dinosaurs, but they have more pectoral muscles (to be able to fly) and their centre of mass is moved to the front, so we can't just look at birds to know how the dinosaurs walked."
+                ],
+                [
+                    "So these researchers raised chickens and attached a faked dinosaur tail to them, weighting about 15% of their mass, to move their centre of mass to the back. When the chickens became adults, they stood with a more vertically-oriented femur, and flexed their knees less when they walked, compared to chickens in the control group."
+                ],
+                [
+                    "You can see the result in ",
+                    {
+                        "href": "https://www.youtube.com/watch?v=1VlgZGg9FTo",
+                        "text": "this video"
+                    },
+                    " to discover how a dino-chicken walks!"
+                ],
+                [
+                    "To know all the experimental details, you can read the article, it is not very long (5 pages) and there are cool images of dino-chickens in it."
+                ]
+            ]
+        },
+        {
+            "title": "Chatter",
+            "imageLink": "https://4.bp.blogspot.com/-AoxsJTKuIp0/T1k41tX-0FI/AAAAAAAARnA/TwCZ3OZn3FM/s1600/speechjammer2.png",
+            "paragraphs": [
+                [
+                    "Let's talk about the 2012 Ig Nobel Prize in acoustics."
+                ],
+                [
+                    "What can you do when someone talks, doesn't want to stop, and it bothers you?"
+                ],
+                [
+                    "In the article ",
+                    {
+                        "href": "https://arxiv.org/pdf/1202.6106",
+                        "text": "\"SpeechJammer: A System Utilizing Artificial Speech Disturbance with Delayed Auditory Feedback\""
+                    },
+                    ", two japanese researchers come with a solution."
+                ],
+                [
+                    "They use the fact that if someone is talking and you send their words back to them with a small well-calibrated delay, their brain bugs and they have to stop talking."
+                ],
+                [
+                    "To implement this phenomenon, they created a sort of \"gun\", that use a directional microphone and a directional speaker to create this effect but only on the person that is targeted by the device."
+                ],
+                [
+                    "So the next time someone talks too much, you know what you can do!"
+                ]
+            ]
+        },
+        {
+            "title": "Frog",
+            "imageLink": "/images/ignobel/frog.png",
+            "imageLegend": "Image: the levitated frog",
+            "paragraphs": [
+                [
+                    "Let's talk about the 2000 Ig Nobel Prize in physics, which rewards the article ",
+                    {
+                        "href": "https://physics.umd.edu/grt/taj/411c/FlyingFrogs.pdf",
+                        "text": "\"Of flying frogs and levitrons\""
+                    },
+                    ", written by M. V. Berryyand and A. K. Geim."
+                ],
+                [
+                    "As its name suggests, in this article the researchers use an intense magnetic field (16 teslas) in an electromagnet to levitate several diamagnetic objects, like plastic spheres, flowers, but also a grasshopper and a young frog!"
+                ],
+                [
+                    "Diamagnetic objects are objects that don't have an intrinsic magnetic moment, but when they are exposed to a magnetic field, a magnetic field with an opposite direction is induced in the material (it is called a material with a negative magnetic susceptibility). In particular, water is diamagnetic (and so the objects that contain much water are too… including frogs!)."
+                ],
+                [
+                    "The researchers have shown that it is possible to find a stable position, in which the electric force, the magnetic force, and the weight of the object cancel each other out, allowing to levitate the object."
+                ], 
+                [
+                    "You can see some of the experiments in ",
+                    {
+                        "href": "https://www.youtube.com/watch?v=KlJsVqc0ywM",
+                        "text": "this video"
+                    },
+                    "."
+                ],
+                [
+                    "There is a lot of electromagnetism in the article, so if it is something you like, don't hesitate to check it!"
+                ],
+                [
+                    "PS: one of the authors, Andre Geim, has also received the 2010 Nobel Prize in physics for his work on graphene."
+                ]
+            ]
+        },
+        {
+            "title": "Fish",
+            "imageLink": "/images/ignobel/fish.png",
+            "paragraphs": [
+                [
+                    "In this post, let's talk about fish with the 2004 Ig Nobel Prize in biology."
+                ],
+                [
+                    "The articles ",
+                    {
+                        "href": "https://www.alr-journal.org/articles/alr/pdf/2003/03/alr3045.pdf",
+                        "text": "\"Sounds produced by herring (Clupea harengus) bubble release\""
+                    },
+                    " and ",
+                    {
+                        "href": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1809969/pdf/15101430.pdf",
+                        "text": "\"Pacific and Atlantic herring produce burst pulse sounds\""
+                    },
+                    " study the sounds that herrings produce when they fart."
+                ],
+                [
+                    "Well, to be precise, herrings have a \"swim bladder\" (an organ filled with air that helps them to stay at a given water depth without effort) that is connected to their anal opening, and the study focused on the noise that is induced when part of this air is released and create bubbles."
+                ],
+                [
+                    "This noise is described as a \"chirp\" by these two articles, and its function is not fully understood yet, but some hypotheses are that it could be used to distract predators, or could be a way for herrings to detect each other or to communicate."
+                ]
+            ]
+        },
+        {
+            "title": "Eggs",
+            "imageLink": "/images/ignobel/egg.png",
+            "paragraphs": [
+                [
+                    "Let's talk about eggs, and about the 2015 Ig Nobel Prize in chemistry."
+                ],
+                [
+                    "The article ",
+                    {
+                        "href": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4388321/pdf/nihms675938.pdf",
+                        "text": "\"Shear stress-mediated refolding of proteins from aggregates and inclusion bodies\""
+                    },
+                    " presents a method that make it possible to unboil an egg."
+                ],
+                [
+                    "This article shows that if you apply shear stress to a fluid (by rotating a tube at a 45° angle, as shown in the image), you can modify the folding structure of the proteins inside this fluid."
+                ],
+                [
+                    "Especially, experiments have been done on hard-boiled egg white, and the researchers were able to refold proteins called lysozymes whose folding structure had been modified by heat, allowing these proteins to regain some of their activity."
+                ],
+                [
+                    "Previous methods already existed to modify the folding structure of proteins, but these dialysis  methods took several days, compared to the method presented in this article that can be done in some minutes."
+                ]
+            ]
+        },
+        {
+            "title": "Beetles",
+            "imageLink": "/images/ignobel/beetle.png",
+            "paragraphs": [
+                [
+                    "In this post, we are going to talk about the 2013 Ig Nobel Prize in biology and astronomy (yes, this is the real category)."
+                ],
+                [
+                    "The article ",
+                    {
+                        "href": "https://www.cell.com/action/showPdf?pii=S0960-9822%2812%2901507-2",
+                        "text": "\"Dung Beetles Use the Milky Way for Orientation\""
+                    },
+                    ", as its name suggests, studies dung beetles' ability to rely on the Milky way to find their way in their environment."
+                ],
+                [
+                    "Until now, the only animal species in which we had observed a use of stars for orientation were birds, seals, and humans."
+                ],
+                [
+                    "But in this study, researchers show that dung beetles push their dung balls in a path that is clearly more straight when they can see a moonless starry sky, compared to an other situation in which they couldn't see above them because of a small \"cap\" that the researchers placed on the beetles' heads (as you can see on the image)."
+                ],
+                [
+                    "They also reproduced this experiment in a planetarium, showing that the most important factor is the Milky Way, since the other elements could be removed from the planetarium projection without significantly changing the beetles' performances. This is not really surprising, because beetles don't see very well, so they can't discriminate most isolated stars, but can see the diffuse light of our galaxy."
+                ]
+            ]
+        },
+        {
+            "title": "Onions",
+            "imageLink": "https://www.researchgate.net/profile/Toshiyuki-Nagata/publication/11076007/figure/fig1/AS:271194075168799@1441669114892/Dont-cry-for-me-inhibiting-the-biosynthesis-of-lachrymatory-factor-could-give-rise-to-a_Q640.jpg",
+            "paragraphs": [
+                [
+                    "Let's talk about onions with the 2013 Ig Nobel Prize in chemistry."
+                ],
+                [
+                    "In the article ",
+                    {
+                        "href": "https://www.researchgate.net/publication/11076007_Plant_biochemistry_An_onion_enzyme_that_makes_the_eyes_water",
+                        "text": "\"An onion enzyme that makes the eyes water\""
+                    },
+                    ", published in the prestigious scientific magazine Nature, a japanese team studies the chemical factor that makes us cry when we chop an onion."
+                ],
+                [
+                    "It was previously thought that this factor (propanthial S-oxide) was produced by the action of the alliinase enzyme, that is responsible for the onion's flavour and nutritional value, and therefore that it would make no sense to imagine an onion that wouldn't make you cry but would still have its flavour."
+                ],
+                [
+                    "But it has been discovered that the alliinase enzyme is also found in garlic, without producing the lachrymatory factor."
+                ],
+                [
+                    "And investigations have showed that this factor's production is only possible in the presence of an other enzyme, who seems to have no purpose other than making us cry, and thus has been called \"lachrymatory-factor synthase\" (LFS)."
+                ],
+                [
+                    "The gene associated with the LFS has been identified, so it looks like it would be possible to deactivate this defense mechanism by supressing this gene, and that it would make it possible to get an onion that could be chopped without making you cry, but would still have its flavour."
+                ],
+                [
+                    "PS: the article is only one page long, so don't hesitate to take a look at it."
+                ]
+            ]
+        }
+    ]
+}
+
